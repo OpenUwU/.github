@@ -7,11 +7,20 @@ Building open-source software. Founded by [@bre4d777](https://github.com/bre4d77
 ## Projects
 
 **[Yukihana](https://github.com/OpenUwU/Yukihana)**  
-Discord music bot
+Discord music bot.
 * Sharding architecture for scalability
 * Spotify playlist synchronization
 * Audio filters and equalization
 * Built-in playlist management
+
+**[assistant-chawn](https://github.com/OpenUwU/assistant-chawn)**  
+User-installable Discord application.
+
+**[anime-readme-quotes](https://github.com/OpenUwU/anime-readme-quotes)**  
+Dynamic SVG anime quote cards for GitHub READMEs.
+
+**[animeQuotes-offlineDB](https://github.com/OpenUwU/animeQuotes-offlineDB)**  
+Community-maintained JSON database of anime quotes.
 
 ## Stack
 
