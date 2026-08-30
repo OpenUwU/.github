@@ -2,11 +2,11 @@
 
 Building open-source software. Founded by [@bre4d777](https://github.com/bre4d777).
 
-[Discord Community](https://discord.gg/pVDAJWDNH3)
+[Discord Community](https://discord.com/invite/Ez4gCJQDxB)
 
 ## Projects
 
-**[Yukihana](https://github.com/OpenUwU/Yukihana)**  
+**[Eleven](https://github.com/OpenUwU/eleven-legacy)**  
 Discord music bot.
 * Sharding architecture for scalability
 * Spotify playlist synchronization
