@@ -1,6 +1,6 @@
 # OpenUwU
 
-Building open-source software. Founded by [@bre4d777](https://github.com/bre4d777).
+Building open-source software. Founded by [@bre4d777](https://github.com/bre4d777) and [mooncarli](https://github.com/mooncarli).
 
 [Discord Community](https://discord.com/invite/Ez4gCJQDxB)
 
